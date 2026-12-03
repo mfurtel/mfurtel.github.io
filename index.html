@@ -1,0 +1,1300 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大战塞丽娜2_动作格斗高清视频_官方正版内容社区</title>
+<meta name="description" content="大战塞丽娜2官方网站，专注动作格斗题材原创高清视频内容，汇聚专业创作者与企业级内容生态，提供精品内容、攻略解析与社区互动。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1220'/%3E%3Cpath d='M20 44 L32 16 L44 44 L32 36 Z' fill='%23ff3b5c'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#0b1020;
+    --bg-soft:#111a2f;
+    --panel:#151f38;
+    --line:rgba(255,255,255,.09);
+    --txt:#e8edf7;
+    --sub:#9aa8c2;
+    --neon:#ff3b5c;
+    --neon2:#38e8ff;
+    --lime:#b6ff3b;
+    --radius:16px;
+    --head-h:112px;
+    color-scheme:dark;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;scroll-padding-top:var(--head-h);}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(255,59,92,.18), transparent 60%),
+      radial-gradient(900px 500px at 10% 10%, rgba(56,232,255,.12), transparent 60%),
+      var(--bg);
+    color:var(--txt);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:800;letter-spacing:.01em;}
+  p{margin:0;}
+  ul{margin:0;padding:0;list-style:none;}
+  .wrap{width:min(1180px,92vw);margin-inline:auto;}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+  /* ===== 公告条 + 页头 吸顶 ===== */
+  .site-top{position:sticky;top:0;z-index:60;}
+  .notice{
+    background:linear-gradient(90deg,#ff3b5c,#ff7a3b 55%,#ffb03b);
+    color:#16070b;font-size:13px;font-weight:700;
+  }
+  .notice .wrap{display:flex;align-items:center;gap:12px;padding:8px 0;overflow:hidden;}
+  .notice .tag{
+    flex:0 0 auto;background:#16070b;color:#ffd7a8;border-radius:999px;
+    padding:2px 10px;font-size:11px;letter-spacing:.08em;
+  }
+  .notice .nq{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .notice .nq b{text-decoration:underline;text-underline-offset:3px;}
+  .notice a.more{flex:0 0 auto;background:rgba(0,0,0,.16);border-radius:999px;padding:2px 10px;font-size:12px;}
+  .notice a.more:hover{background:rgba(0,0,0,.3);}
+
+  header.hd{
+    background:rgba(9,14,28,.9);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .hd .wrap{display:flex;align-items:center;gap:18px;height:76px;}
+  .brand{display:flex;align-items:center;gap:10px;flex:0 0 auto;}
+  .brand .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(145deg,#ff3b5c,#7a1cff);display:grid;place-items:center;box-shadow:0 6px 22px rgba(255,59,92,.35);}
+  .brand .mark svg{width:22px;height:22px;}
+  .brand .bt{font-size:18px;font-weight:900;letter-spacing:.02em;}
+  .brand .bs{display:block;font-size:10px;color:var(--sub);letter-spacing:.22em;font-weight:600;}
+  nav.main{display:flex;gap:4px;flex:1 1 auto;min-width:0;flex-wrap:wrap;}
+  nav.main a{
+    font-size:14px;color:var(--sub);padding:8px 12px;border-radius:10px;font-weight:600;
+    transition:.18s;
+  }
+  nav.main a:hover{color:#fff;background:rgba(255,255,255,.07);}
+  .hd-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto;}
+  .search{
+    display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);
+    border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 14px;transition:.2s;
+  }
+  .search:focus-within{border-color:rgba(56,232,255,.6);box-shadow:0 0 0 3px rgba(56,232,255,.12);}
+  .search input{
+    background:transparent;border:0;outline:none;color:var(--txt);font-size:13px;width:132px;font-family:inherit;
+  }
+  .search input::placeholder{color:#6d7c98;}
+  .search button{
+    border:0;cursor:pointer;background:linear-gradient(145deg,#ff3b5c,#ff7a3b);
+    color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:5px 12px;font-family:inherit;
+  }
+  .burger{display:none;border:1px solid var(--line);background:rgba(255,255,255,.06);color:#fff;border-radius:10px;width:40px;height:38px;cursor:pointer;font-size:18px;line-height:1;font-family:inherit;}
+  .search-feed{
+    display:none;font-size:12.5px;color:var(--neon2);background:rgba(56,232,255,.08);
+    border:1px dashed rgba(56,232,255,.35);border-radius:10px;padding:7px 12px;margin-bottom:14px;
+  }
+  .search-feed.on{display:block;}
+
+  /* ===== 通用 ===== */
+  section{padding:64px 0;}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:26px;flex-wrap:wrap;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;
+    letter-spacing:.2em;color:var(--neon2);text-transform:uppercase;margin-bottom:10px;
+  }
+  .eyebrow::before{content:"";width:22px;height:2px;background:var(--neon2);display:block;}
+  h2.sec-t{font-size:clamp(22px,3vw,32px);}
+  h2.sec-t em{font-style:normal;color:var(--neon);}
+  .sec-sub{color:var(--sub);font-size:14px;margin-top:8px;max-width:60ch;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:7px;
+    padding:10px 20px;border-radius:999px;font-size:14px;font-weight:700;cursor:pointer;
+    border:1px solid transparent;font-family:inherit;transition:.2s;white-space:nowrap;
+  }
+  .btn-p{background:linear-gradient(145deg,#ff3b5c,#ff7a3b);color:#fff;box-shadow:0 8px 26px rgba(255,59,92,.28);}
+  .btn-p:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(255,59,92,.42);}
+  .btn-g{border-color:var(--line);color:var(--txt);background:rgba(255,255,255,.04);}
+  .btn-g:hover{border-color:rgba(56,232,255,.5);color:var(--neon2);}
+  .card{
+    background:linear-gradient(160deg,rgba(255,255,255,.055),rgba(255,255,255,.018));
+    border:1px solid var(--line);border-radius:var(--radius);transition:.22s;
+  }
+  .card:hover{border-color:rgba(255,59,92,.45);transform:translateY(-3px);}
+  .tagline{display:flex;flex-wrap:wrap;gap:6px;}
+  .chip{
+    font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;
+    background:rgba(56,232,255,.1);color:#8ceaff;border:1px solid rgba(56,232,255,.22);
+  }
+  .chip.pink{background:rgba(255,59,92,.12);color:#ff9cb0;border-color:rgba(255,59,92,.28);}
+  .chip.lime{background:rgba(182,255,59,.1);color:#d3ff85;border-color:rgba(182,255,59,.25);}
+
+  /* ===== 首屏 左文右侧大图 ===== */
+  .hero{padding:52px 0 60px;}
+  .hero-grid{display:grid;grid-template-columns:1.18fr 1fr;gap:40px;align-items:center;minmax:0;}
+  .hero-copy h1{
+    font-size:clamp(34px,5.2vw,62px);line-height:1.08;letter-spacing:-.01em;margin:14px 0 18px;
+    text-wrap:balance;
+  }
+  .hero-copy h1 span{
+    background:linear-gradient(100deg,#ff3b5c,#ff9a3b 60%,#ffd83b);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero-copy .lead{font-size:15.5px;color:#c3cee2;max-width:56ch;}
+  .hero-copy .lead b{color:#fff;}
+  .hero-badge{
+    display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;
+    letter-spacing:.14em;color:#ffd7a8;background:rgba(255,59,92,.12);
+    border:1px solid rgba(255,59,92,.35);padding:6px 14px;border-radius:999px;
+  }
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(182,255,59,.18);}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0 26px;}
+  .stat{background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:13px;padding:13px 14px;}
+  .stat b{display:block;font-size:clamp(19px,2.4vw,25px);color:#fff;letter-spacing:.01em;}
+  .stat b i{font-style:normal;font-size:13px;color:var(--neon2);margin-left:2px;}
+  .stat span{font-size:12px;color:var(--sub);}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;}
+  .hero-visual{position:relative;}
+  .hero-visual .frame{
+    border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.14);
+    box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 1px rgba(255,59,92,.12) inset;
+  }
+  .hero-visual .frame svg{width:100%;height:auto;aspect-ratio:4/5;}
+  .hero-visual .float{
+    position:absolute;left:-16px;bottom:20px;background:rgba(11,16,32,.92);
+    border:1px solid var(--line);border-radius:13px;padding:9px 14px;display:flex;align-items:center;gap:10px;
+    box-shadow:0 14px 34px rgba(0,0,0,.5);backdrop-filter:blur(8px);
+  }
+  .hero-visual .float .live{font-size:10px;font-weight:900;color:#fff;background:var(--neon);padding:2px 7px;border-radius:5px;letter-spacing:.08em;}
+  .hero-visual .float small{font-size:12px;color:var(--sub);}
+
+  /* ===== 品牌解析（关键词解析） ===== */
+  .analysis{background:linear-gradient(180deg,rgba(21,31,56,.55),rgba(11,16,32,0));border-block:1px solid var(--line);}
+  .ana-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:34px;align-items:start;}
+  .ana-body p{color:#c3cee2;font-size:14.6px;margin-bottom:14px;}
+  .ana-body h3{font-size:17.5px;margin:22px 0 8px;color:#fff;}
+  .ana-body h3::before{content:"▍";color:var(--neon);margin-right:6px;font-size:14px;}
+  .ana-side{display:grid;gap:14px;}
+  .side-card{padding:18px;background:linear-gradient(160deg,rgba(56,232,255,.1),rgba(255,255,255,.02));border:1px solid rgba(56,232,255,.22);border-radius:14px;}
+  .side-card h4{font-size:14px;margin-bottom:8px;color:var(--neon2);}
+  .side-card p{font-size:13px;color:#b5c1d6;}
+  .meta-list{display:grid;gap:8px;font-size:13px;}
+  .meta-list li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed rgba(255,255,255,.1);padding-bottom:8px;color:var(--sub);}
+  .meta-list li b{color:#fff;font-weight:700;}
+
+  /* ===== 视频流（两列图文卡片） ===== */
+  .vid-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;}
+  .vid{display:flex;flex-direction:column;overflow:hidden;}
+  .vid .thumb{position:relative;overflow:hidden;border-bottom:1px solid var(--line);}
+  .vid .thumb svg{width:100%;height:auto;aspect-ratio:16/9;}
+  .vid .thumb .play{
+    position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;
+  }
+  .vid .thumb .play i{
+    width:52px;height:52px;border-radius:50%;background:rgba(11,16,32,.62);
+    border:1px solid rgba(255,255,255,.35);display:grid;place-items:center;backdrop-filter:blur(4px);
+  }
+  .vid .thumb .play i::after{content:"";border-left:14px solid #fff;border-block:8px solid transparent;margin-left:4px;}
+  .vid .thumb .dur{position:absolute;right:10px;bottom:10px;font-size:11px;font-weight:800;background:rgba(0,0,0,.7);padding:2px 7px;border-radius:5px;}
+  .vid-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1;}
+  .vid-body h3{font-size:16.5px;line-height:1.45;}
+  .vid-body .desc{font-size:13.2px;color:var(--sub);flex:1;}
+  .vid-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:12px;color:var(--sub);}
+  .vid-meta .author{display:flex;align-items:center;gap:6px;color:#cfd9ea;}
+  .mini-av{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:10px;font-weight:900;color:#08101f;flex:0 0 auto;}
+  .acts{display:flex;gap:6px;flex-wrap:wrap;padding-top:4px;border-top:1px dashed rgba(255,255,255,.09);}
+  .act{
+    display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--sub);
+    background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:999px;
+    padding:5px 11px;cursor:pointer;font-family:inherit;transition:.18s;
+  }
+  .act:hover{color:#fff;border-color:rgba(255,59,92,.5);background:rgba(255,59,92,.12);}
+  .act.liked{color:#ff8ea3;border-color:rgba(255,59,92,.6);background:rgba(255,59,92,.18);}
+
+  /* 文字条目流 */
+  .list-vid{display:grid;gap:12px;margin-top:24px;}
+  .lv{
+    display:grid;grid-template-columns:52px 1fr auto;gap:16px;align-items:center;
+    padding:14px 18px;border:1px solid var(--line);border-radius:13px;background:rgba(255,255,255,.032);transition:.2s;
+  }
+  .lv:hover{border-color:rgba(56,232,255,.4);background:rgba(56,232,255,.06);}
+  .lv .no{font-size:20px;font-weight:900;color:rgba(255,255,255,.2);font-variant-numeric:tabular-nums;}
+  .lv h4{font-size:15px;margin-bottom:3px;}
+  .lv p{font-size:12.6px;color:var(--sub);}
+  .lv .k{font-size:12px;color:var(--neon2);font-weight:800;white-space:nowrap;}
+
+  /* ===== 专题 ===== */
+  .topic-grid{display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:20px;}
+  .topic{padding:20px;display:flex;flex-direction:column;gap:12px;}
+  .topic.feature{background:linear-gradient(165deg,rgba(255,59,92,.16),rgba(21,31,56,.6));border-color:rgba(255,59,92,.35);}
+  .topic .status{font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--lime);}
+  .topic .status.done{color:var(--sub);}
+  .topic h3{font-size:17px;}
+  .topic .td{font-size:13px;color:#b5c1d6;}
+  .topic ol{display:grid;gap:8px;font-size:12.8px;color:#c8d3e5;margin-top:2px;}
+  .topic ol li{display:flex;gap:8px;align-items:baseline;}
+  .topic ol li::before{content:"›";color:var(--neon);font-weight:900;}
+  .topic .tfig{border-radius:12px;overflow:hidden;border:1px solid var(--line);}
+  .topic .tfig svg{width:100%;height:auto;aspect-ratio:16/9;}
+
+  /* ===== 作者矩阵（双列简介） ===== */
+  .authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+  .au{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:20px;align-items:start;}
+  .au .av{width:64px;height:64px;border-radius:18px;overflow:hidden;border:1px solid var(--line);}
+  .au .av svg{width:100%;height:100%;}
+  .au h3{font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+  .au h3 .vf{font-size:10px;font-weight:800;background:rgba(56,232,255,.14);border:1px solid rgba(56,232,255,.35);color:#8ceaff;padding:1px 6px;border-radius:5px;}
+  .au .role{font-size:12px;color:var(--neon2);font-weight:700;margin:3px 0 7px;}
+  .au .bio{font-size:13px;color:var(--sub);}
+  .au .nums{display:flex;gap:14px;margin-top:10px;font-size:11.5px;color:#93a2bd;}
+  .au .nums b{color:#fff;font-size:13px;margin-right:2px;}
+  .au .morelink{margin-top:10px;font-size:12px;font-weight:800;color:var(--neon);cursor:pointer;background:none;border:0;padding:0;font-family:inherit;}
+  .au .morelink:hover{text-decoration:underline;}
+
+  /* ===== 榜单/评价 ===== */
+  .rank-eval{display:grid;grid-template-columns:1fr 1.35fr;gap:24px;align-items:start;}
+  .rank{padding:20px;}
+  .rank .rh{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;}
+  .rank .rh h3{font-size:15.5px;}
+  .rank .rh span{font-size:11px;color:var(--sub);}
+  .rrow{display:grid;grid-template-columns:26px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.09);}
+  .rrow:last-child{border-bottom:0;}
+  .rrow .rn{font-weight:900;font-size:14px;color:var(--neon2);}
+  .rrow .rn.top{color:var(--neon);}
+  .rrow .rt{font-size:13.4px;font-weight:600;}
+  .rrow .rt small{display:block;font-weight:500;color:var(--sub);font-size:11.5px;}
+  .rrow .rv{font-size:12px;font-weight:800;color:var(--lime);white-space:nowrap;}
+  .evals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
+  .ev{padding:16px;display:flex;flex-direction:column;gap:9px;}
+  .ev .eh{display:flex;align-items:center;gap:8px;}
+  .ev .eh .mini-av{width:24px;height:24px;font-size:11px;}
+  .ev .eh b{font-size:12.5px;}
+  .ev .eh span{font-size:11px;color:var(--sub);margin-left:auto;}
+  .ev p{font-size:13px;color:#c3cee2;}
+  .ev .stars{font-size:11px;color:#ffc93b;letter-spacing:2px;}
+
+  /* ===== 企业动态 / FAQ ===== */
+  .dual{display:grid;grid-template-columns:1fr 1.15fr;gap:26px;align-items:start;}
+  .news{display:grid;gap:10px;}
+  .nw{display:grid;grid-template-columns:88px 1fr;gap:14px;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.03);}
+  .nw time{font-size:11.5px;color:var(--neon2);font-weight:800;letter-spacing:.03em;}
+  .nw h4{font-size:14px;margin-bottom:3px;}
+  .nw p{font-size:12.4px;color:var(--sub);}
+  .faq{display:grid;gap:10px;}
+  details.qa{border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03);padding:0 16px;}
+  details.qa[open]{border-color:rgba(56,232,255,.4);background:rgba(56,232,255,.05);}
+  details.qa summary{
+    cursor:pointer;padding:14px 0;font-size:14px;font-weight:700;list-style:none;
+    display:flex;align-items:center;gap:10px;
+  }
+  details.qa summary::-webkit-details-marker{display:none;}
+  details.qa summary::after{content:"+";margin-left:auto;color:var(--neon);font-size:18px;font-weight:800;}
+  details.qa[open] summary::after{content:"–";}
+  details.qa p{font-size:13px;color:var(--sub);padding:0 0 14px;}
+
+  /* ===== 合作墙 ===== */
+  .partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;}
+  .pt{
+    padding:18px 14px;border:1px solid var(--line);border-radius:13px;background:rgba(255,255,255,.03);
+    display:flex;align-items:center;gap:10px;transition:.2s;
+  }
+  .pt:hover{border-color:rgba(255,59,92,.4);}
+  .pt .pm{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;font-weight:900;font-size:13px;color:#0a1020;flex:0 0 auto;}
+  .pt b{font-size:13px;display:block;}
+  .pt span{font-size:11px;color:var(--sub);}
+
+  /* ===== 页脚 ===== */
+  footer{border-top:1px solid var(--line);background:rgba(6,10,20,.85);padding:48px 0 26px;}
+  .ft-grid{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:30px;}
+  .ft-brand p{font-size:13px;color:var(--sub);margin-top:12px;max-width:38ch;}
+  .ft h4{font-size:13px;margin-bottom:12px;color:#fff;letter-spacing:.05em;}
+  .ft li{font-size:12.8px;color:var(--sub);margin-bottom:8px;}
+  .ft li a:hover{color:var(--neon2);}
+  .ft-bottom{
+    margin-top:32px;padding-top:20px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px;color:#7b8aa5;
+  }
+
+  /* ===== 弹窗 & Toast ===== */
+  .mask{
+    position:fixed;inset:0;background:rgba(4,7,14,.75);backdrop-filter:blur(6px);
+    display:none;z-index:120;padding:24px;overflow:auto;
+  }
+  .mask.on{display:flex;align-items:center;justify-content:center;}
+  .modal{
+    width:min(520px,94vw);background:#121b30;border:1px solid rgba(255,255,255,.14);
+    border-radius:18px;padding:24px;box-shadow:0 40px 90px rgba(0,0,0,.65);position:relative;
+  }
+  .modal h3{font-size:18px;margin-bottom:6px;}
+  .modal .mh{font-size:13px;color:var(--sub);margin-bottom:16px;}
+  .modal .close{
+    position:absolute;right:14px;top:12px;border:0;background:rgba(255,255,255,.08);color:#fff;
+    width:30px;height:30px;border-radius:50%;cursor:pointer;font-size:16px;line-height:1;font-family:inherit;
+  }
+  .modal input,.modal textarea{
+    width:100%;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:10px;
+    padding:11px 13px;color:var(--txt);font-size:13px;font-family:inherit;outline:none;margin-bottom:12px;
+  }
+  .modal input:focus,.modal textarea:focus{border-color:rgba(56,232,255,.6);}
+  .modal textarea{min-height:96px;resize:vertical;}
+  .share-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:6px;}
+  .share-row button{
+    padding:12px 8px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.05);
+    color:#fff;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit;transition:.18s;
+  }
+  .share-row button:hover{border-color:rgba(255,59,92,.5);background:rgba(255,59,92,.12);}
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:#1b2740;border:1px solid rgba(56,232,255,.5);color:#dffbff;
+    padding:11px 22px;border-radius:999px;font-size:13px;font-weight:700;z-index:200;
+    opacity:0;pointer-events:none;transition:.28s;box-shadow:0 14px 40px rgba(0,0,0,.5);
+  }
+  .toast.on{opacity:1;transform:translate(-50%,0);}
+  .top-btn{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:linear-gradient(145deg,#ff3b5c,#ff7a3b);border:0;color:#fff;font-size:19px;
+    cursor:pointer;z-index:90;opacity:0;pointer-events:none;transition:.25s;
+    box-shadow:0 10px 30px rgba(255,59,92,.4);font-family:inherit;
+  }
+  .top-btn.on{opacity:1;pointer-events:auto;}
+
+  /* ===== 响应式 ===== */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:30px;}
+    .ana-grid{grid-template-columns:1fr;}
+    .topic-grid{grid-template-columns:1fr 1fr;}
+    .rank-eval{grid-template-columns:1fr;}
+    .dual{grid-template-columns:1fr;}
+    .ft-grid{grid-template-columns:1fr 1fr;}
+    .partners{grid-template-columns:repeat(2,minmax(0,1fr));}
+  }
+  @media (max-width:820px){
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;background:#0d1526;
+      border-bottom:1px solid var(--line);padding:12px 4vw 18px;flex-direction:column;gap:2px;
+      box-shadow:0 24px 50px rgba(0,0,0,.5);
+    }
+    nav.main.open{display:flex;}
+    nav.main a{padding:11px 14px;font-size:14.5px;}
+    .burger{display:block;}
+    .hd .wrap{position:relative;}
+    .search input{width:96px;}
+    .vid-grid{grid-template-columns:1fr;}
+    .authors{grid-template-columns:1fr;}
+    .evals{grid-template-columns:1fr;}
+  }
+  @media (max-width:640px){
+    :root{--head-h:106px;}
+    .topic-grid{grid-template-columns:1fr;}
+    .hero-stats{grid-template-columns:1fr;gap:9px;}
+    .stat{display:flex;align-items:center;justify-content:space-between;gap:10px;}
+    .stat b{font-size:22px;}
+    .lv{grid-template-columns:36px 1fr;gap:10px;}
+    .lv .k{grid-column:2;justify-self:start;font-size:11.5px;}
+    .au{grid-template-columns:52px 1fr;padding:16px;gap:12px;}
+    .au .av{width:52px;height:52px;border-radius:14px;}
+    .ft-grid{grid-template-columns:1fr;}
+    .partners{grid-template-columns:1fr;}
+    .hero-visual .float{left:8px;bottom:10px;padding:7px 11px;}
+    .search{display:none;}
+    .nw{grid-template-columns:1fr;gap:6px;}
+    section{padding:48px 0;}
+    .share-row{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="site-top">
+  <div class="notice" role="region" aria-label="站内公告">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <span class="nq">新增《大战塞丽娜2》<b>第 3 季高难度连招拆解</b> 4 部高清正片，同步开放「冬日格斗挑战」报名通道与投稿入口。</span>
+      <a class="more" href="#news">查看详情</a>
+    </div>
+  </div>
+
+  <header class="hd">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="塞丽娜映像官方网站首页">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M14 50 L32 10 L50 50 L32 40 Z" fill="#fff"/></svg>
+        </span>
+        <span class="bt">塞丽娜映像<span class="bs">SERENA VISION</span></span>
+      </a>
+      <nav class="main" id="mainNav" aria-label="主导航">
+        <a href="#brand">品牌</a>
+        <a href="#analysis">深度解析</a>
+        <a href="#videos">视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#rank">榜单评价</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="hd-tools">
+        <form class="search" id="searchForm" role="search" onsubmit="return false;">
+          <input id="searchInput" type="search" placeholder="搜索视频 / 创作者" aria-label="站内搜索">
+          <button type="submit" id="searchBtn">搜索</button>
+        </form>
+        <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- ===== 首屏 ===== -->
+  <section class="hero" id="brand">
+    <div class="wrap">
+      <div class="search-feed" id="searchFeed" aria-live="polite"></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="hero-badge"><i class="dot" aria-hidden="true"></i>官方网站 · 动作格斗视频品牌</span>
+          <h1>大战塞丽娜2</h1>
+          <p class="lead">
+            作为深耕动作格斗垂直领域的视频品牌，<b>塞丽娜映像官方网站</b>致力于为创作者与企业搭建高品质、正版高清的内容生态。我们以原创影像记录每一次交锋，用专业分镜还原每一帧力量感，让热爱格斗的人在这里找到值得信赖的社区与持续成长的空间。
+          </p>
+          <div class="hero-stats">
+            <div class="stat"><b data-count="1286">0</b><i>+</i><span>原创高清正片</span></div>
+            <div class="stat"><b data-count="46">0</b><i>万</i><span>社区创作者关注</span></div>
+            <div class="stat"><b data-count="98">0</b><i>%</i><span>用户口碑好评率</span></div>
+          </div>
+          <div class="hero-cta">
+            <a class="btn btn-p" href="#videos">观看精品内容</a>
+            <a class="btn btn-g" href="#topics">进入专题企划</a>
+            <button class="btn btn-g" type="button" data-open="submit">投稿 / 报名挑战</button>
+            <button class="btn btn-g" type="button" data-open="share">分享官网</button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="frame">
+            <svg viewBox="0 0 800 1000" role="img" aria-label="大战塞丽娜2主视觉：霓虹格斗场中两位角色对视的插画">
+              <defs>
+                <linearGradient id="hBg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#0a1230"/><stop offset=".55" stop-color="#171a3c"/><stop offset="1" stop-color="#2a0f2c"/>
+                </linearGradient>
+                <linearGradient id="hGlow" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#ff3b5c"/><stop offset="1" stop-color="#ffb03b"/>
+                </linearGradient>
+                <linearGradient id="hCyan" x1="0" y1="1" x2="1" y2="0">
+                  <stop offset="0" stop-color="#38e8ff"/><stop offset="1" stop-color="#7a5bff"/>
+                </linearGradient>
+              </defs>
+              <rect width="800" height="1000" fill="url(#hBg)"/>
+              <g opacity=".5" stroke="#38e8ff" stroke-width="1">
+                <path d="M0 720 L800 620"/><path d="M0 800 L800 700"/><path d="M0 880 L800 780"/>
+              </g>
+              <circle cx="560" cy="300" r="150" fill="none" stroke="url(#hCyan)" stroke-width="2" opacity=".55"/>
+              <circle cx="560" cy="300" r="205" fill="none" stroke="url(#hGlow)" stroke-width="1.2" opacity=".4" stroke-dasharray="10 14"/>
+              <!-- 左侧角色 -->
+              <g transform="translate(190 470)">
+                <circle cx="0" cy="-120" r="58" fill="#1b2547" stroke="#38e8ff" stroke-width="3"/>
+                <path d="M-46 -108 q46 -40 92 0 l10 36 q-46 26 -112 0 z" fill="url(#hCyan)" opacity=".85"/>
+                <path d="M-70 -40 q70 -30 140 0 l34 160 q-104 40 -208 0 z" fill="#16203d" stroke="#38e8ff" stroke-width="3"/>
+                <path d="M-108 40 q-38 40 -30 118" fill="none" stroke="#38e8ff" stroke-width="13" stroke-linecap="round"/>
+                <path d="M106 30 q46 46 62 122" fill="none" stroke="#38e8ff" stroke-width="13" stroke-linecap="round"/>
+                <path d="M-52 150 l-16 150 M52 150 l20 150" stroke="#38e8ff" stroke-width="17" stroke-linecap="round"/>
+                <circle cx="0" cy="-120" r="58" fill="url(#hCyan)" opacity=".14"/>
+              </g>
+              <!-- 右侧角色 -->
+              <g transform="translate(600 520)">
+                <circle cx="0" cy="-120" r="58" fill="#2c1220" stroke="url(#hGlow)" stroke-width="3"/>
+                <path d="M-48 -112 q48 -42 96 0 l12 40 q-48 26 -120 0 z" fill="url(#hGlow)" opacity=".9"/>
+                <path d="M-74 -40 q74 -32 148 0 l36 168 q-110 42 -220 0 z" fill="#241329" stroke="#ff3b5c" stroke-width="3"/>
+                <path d="M-116 44 q-42 36 -34 120" fill="none" stroke="#ff3b5c" stroke-width="13" stroke-linecap="round"/>
+                <path d="M112 34 q52 44 70 124" fill="none" stroke="#ff3b5c" stroke-width="13" stroke-linecap="round"/>
+                <path d="M-56 158 l-14 148 M56 158 l24 148" stroke="#ff3b5c" stroke-width="17" stroke-linecap="round"/>
+                <circle cx="0" cy="-120" r="58" fill="url(#hGlow)" opacity=".16"/>
+              </g>
+              <!-- 中央冲击 -->
+              <g transform="translate(400 470)">
+                <path d="M-88 0 L0 -26 L88 0 L0 26 Z" fill="#fff" opacity=".92"/>
+                <path d="M-34 -70 L0 -140 L34 -70 L0 -30 Z" fill="#ffd83b" opacity=".9"/>
+                <path d="M-34 70 L0 140 L34 70 L0 30 Z" fill="#ffd83b" opacity=".9"/>
+                <circle cx="0" cy="0" r="26" fill="#fff"/>
+              </g>
+              <g fill="#e8edf7" opacity=".85" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-weight="800">
+                <text x="56" y="86" font-size="30" letter-spacing="6">SERENA</text>
+                <text x="56" y="126" font-size="46" letter-spacing="2">大战塞丽娜2</text>
+              </g>
+              <text x="58" y="168" fill="#8ceaff" font-size="17" letter-spacing="4" font-family="PingFang SC,Microsoft YaHei,sans-serif">SEASON 3 · 高清正片 · 官方频道</text>
+              <g transform="translate(58 900)">
+                <rect width="230" height="52" rx="26" fill="#ff3b5c"/>
+                <text x="115" y="34" text-anchor="middle" fill="#fff" font-size="18" font-weight="800" font-family="PingFang SC,Microsoft YaHei,sans-serif">▶ 立即观看第 3 季</text>
+              </g>
+            </svg>
+          </div>
+          <div class="float">
+            <span class="live">LIVE</span>
+            <small>冬季格斗挑战 · 报名进行中</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 关键词解析 ===== -->
+  <section class="analysis" id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">深度解析</span>
+          <h2 class="sec-t">为什么<em>《大战塞丽娜2》</em>值得被认真记录</h2>
+          <p class="sec-sub">从题材内核、影像语言到社区生态，我们用 800 字以上的篇幅，拆解一部动作格斗系列的长期价值。</p>
+        </div>
+      </div>
+      <div class="ana-grid">
+        <div class="ana-body">
+          <h3>题材内核：从对抗到自我成长</h3>
+          <p>《大战塞丽娜2》延续了前作以近身对抗为核心的叙事结构，但真正吸引观众的部分，并非单点爆发的招式，而是角色在一次次失利与复盘中完成的成长。第 3 季把镜头更多地留在训练场、休息室与深夜的复盘画面里，让每一次出拳都有前因后果。也正因如此，这部作品在动作片受众之外，收获了相当数量的情感向观众，成为平台里少见的「可反复观看」的格斗内容。</p>
+          <p>作为官方网站，我们在内容编排上刻意降低了噱头式剪辑的比例，保留完整的攻防回合，让观众能看清起手、位移与收势。这种处理方式对剪辑与调色提出了更高要求，但也让《大战塞丽娜2》的高清正片拥有了回看价值，成为许多创作者二次解读的素材基础。</p>
+          <h3>影像语言：分镜、节奏与色彩</h3>
+          <p>动作场面的质感，七分靠分镜、三分靠调色。塞丽娜映像的摄制团队在这一季采用了双机位交叉拍摄，主机位负责中近景的力量传递，副机位专注手部与脚下的小动作，后期通过节拍点对齐，让画面在快节奏中依然清晰。色彩上以冷蓝为基底、以暖橙与亮红作为情绪爆点，形成明显的视觉记忆点，这也是本页视觉风格的来源。</p>
+          <p>我们同时把每一场关键对局拆成「起手—交锋—决胜」三段式结构，观众可以在视频条目中直接跳到关心的段落。对于想学习动作镜头的创作者，这套分镜模板已在创作灵感板块开放参考，鼓励更多人在垂直领域做出专业表达。</p>
+          <h3>内容生态：创作者与观众共同生长</h3>
+          <p>一个动作格斗品牌要走得远，靠的不是单部作品，而是持续运营的内容生态。塞丽娜映像以官方网站为枢纽，把正片、拆解、访谈、幕后与用户投稿放在同一条内容链路上：正片带来新观众，拆解留住深度用户，访谈沉淀创作者口碑，幕后与投稿则让社区保持活力。我们坚持原创与正版，坚持高清与专业，也坚持对每一条投稿给出反馈。</p>
+          <p>截至本季更新，站内已累计 1286 部原创高清正片，46 万社区用户关注创作者动态，好评率稳定在 98%。这些数字不是终点，而是我们持续运营、值得信赖的证明。对企业合作方而言，这里不只是曝光位，更是一个能沉淀品牌故事与影响力的内容场。</p>
+          <h3>观看建议：新手如何快速入门</h3>
+          <p>如果你第一次接触《大战塞丽娜2》，建议先看本页推荐的「新手三集」：规则速览、经典对局复盘、角色动机解析。看完这三集，你就能理解招式背后的逻辑。之后可以进入专题企划，按兴趣挑选连招拆解或幕后纪实。社区中的创作者也会定期整理攻略，帮助新观众少走弯路。</p>
+        </div>
+        <aside class="ana-side" aria-label="内容概览">
+          <div class="side-card">
+            <h4>本季内容概览</h4>
+            <ul class="meta-list">
+              <li><span>正片集数</span><b>24 集</b></li>
+              <li><span>单集时长</span><b>18–32 分钟</b></li>
+              <li><span>画质规格</span><b>4K / 高清</b></li>
+              <li><span>更新频率</span><b>每周五 20:00</b></li>
+              <li><span>当前进度</span><b>更新中</b></li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h4>官方提示</h4>
+            <p>本页所有正片均为官方授权高清版本，转载与二次创作请遵循版权说明。投稿请通过页面底部入口提交，我们会在 3 个工作日内给出反馈。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 视频流 ===== -->
+  <section id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">精品内容</span>
+          <h2 class="sec-t">本周<em>热门视频</em>与官方推荐</h2>
+          <p class="sec-sub">两列重点图文卡片 + 文字条目索引，覆盖正片、拆解与幕后三类内容，每项均标注作者与互动数据。</p>
+        </div>
+        <a class="btn btn-g" href="#topics">查看全部专题</a>
+      </div>
+
+      <div class="vid-grid">
+        <article class="card vid">
+          <div class="thumb">
+            <svg viewBox="0 0 800 450" role="img" aria-label="第 3 季第 1 集封面：雨夜天台上的对峙剪影">
+              <defs>
+                <linearGradient id="v1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1a3a"/><stop offset="1" stop-color="#3a1b46"/></linearGradient>
+              </defs>
+              <rect width="800" height="450" fill="url(#v1)"/>
+              <g stroke="#7ee6ff" stroke-width="1.2" opacity=".5">
+                <path d="M60 0 L20 450"/><path d="M160 0 L120 450"/><path d="M260 0 L220 450"/>
+                <path d="M540 0 L580 450"/><path d="M640 0 L680 450"/><path d="M740 0 L780 450"/>
+              </g>
+              <rect x="0" y="330" width="800" height="120" fill="#070d1c"/>
+              <g fill="#0a1228" stroke="#ff3b5c" stroke-width="2.5">
+                <circle cx="250" cy="200" r="34"/><path d="M216 236 q34 -18 68 0 l20 100 h-108 z"/>
+              </g>
+              <g fill="#0a1228" stroke="#38e8ff" stroke-width="2.5">
+                <circle cx="550" cy="196" r="34"/><path d="M516 232 q34 -18 68 0 l20 100 h-108 z"/>
+              </g>
+              <g stroke="#ffd83b" stroke-width="4" opacity=".9"><path d="M370 190 L430 210"/><path d="M428 176 L392 224"/></g>
+              <text x="40" y="60" fill="#fff" font-size="26" font-weight="800" font-family="PingFang SC,Microsoft YaHei,sans-serif">EP01 雨夜 · 第一次交锋</text>
+              <text x="40" y="94" fill="#8ceaff" font-size="16" font-family="PingFang SC,Microsoft YaHei,sans-serif">4K 高清正片 · 官方频道</text>
+            </svg>
+            <span class="play" aria-hidden="true"><i></i></span>
+            <span class="dur">28:41</span>
+          </div>
+          <div class="vid-body">
+            <div class="tagline"><span class="chip pink">正片</span><span class="chip">格斗</span><span class="chip lime">季更</span></div>
+            <h3>雨夜天台的对峙：第 3 季第 1 集完整拆解</h3>
+            <p class="desc">从起手节奏到收势呼吸，逐帧还原本集最重要的 3 段攻防，附摄制机位说明。</p>
+            <div class="vid-meta">
+              <span class="author"><span class="mini-av" style="background:linear-gradient(145deg,#ff3b5c,#ffb03b)">塞</span>塞丽娜映像官方</span>
+              <span>12.4 万播放</span><span>2.1 万点赞</span>
+            </div>
+            <div class="acts">
+              <button class="act" type="button" data-like>👍 <span>2.1万</span></button>
+              <button class="act" type="button" data-fav>♡ 收藏</button>
+              <button class="act" type="button" data-open="comment">💬 评论</button>
+              <button class="act" type="button" data-copy>🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card vid">
+          <div class="thumb">
+            <svg viewBox="0 0 800 450" role="img" aria-label="连招拆解封面：分屏展示三段连击动作示意">
+              <defs>
+                <linearGradient id="v2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151f38"/><stop offset="1" stop-color="#0c2b33"/></linearGradient>
+              </defs>
+              <rect width="800" height="450" fill="url(#v2)"/>
+              <g opacity=".35" stroke="#38e8ff" stroke-width="1">
+                <path d="M0 120 H800 M0 240 H800 M0 360 H800 M200 0 V450 M400 0 V450 M600 0 V450"/>
+              </g>
+              <g>
+                <rect x="34" y="100" width="220" height="240" rx="10" fill="#0a1228" stroke="#38e8ff" stroke-width="2"/>
+                <rect x="290" y="100" width="220" height="240" rx="10" fill="#0a1228" stroke="#ffb03b" stroke-width="2"/>
+                <rect x="546" y="100" width="220" height="240" rx="10" fill="#0a1228" stroke="#ff3b5c" stroke-width="2"/>
+                <circle cx="144" cy="200" r="26" fill="#38e8ff" opacity=".8"/>
+                <path d="M120 226 h48 l14 90 h-76 z" fill="#38e8ff" opacity=".5"/>
+                <circle cx="400" cy="200" r="26" fill="#ffb03b" opacity=".85"/>
+                <path d="M376 226 h48 l14 90 h-76 z" fill="#ffb03b" opacity=".5"/>
+                <circle cx="656" cy="200" r="26" fill="#ff3b5c" opacity=".85"/>
+                <path d="M632 226 h48 l14 90 h-76 z" fill="#ff3b5c" opacity=".5"/>
+              </g>
+              <text x="34" y="70" fill="#fff" font-size="24" font-weight="800" font-family="PingFang SC,Microsoft YaHei,sans-serif">三段连招：高级技巧拆解</text>
+            </svg>
+            <span class="play" aria-hidden="true"><i></i></span>
+            <span class="dur">18:05</span>
+          </div>
+          <div class="vid-body">
+            <div class="tagline"><span class="chip">教程干货</span><span class="chip pink">拆解</span><span class="chip lime">进阶</span></div>
+            <h3>三段连招的节奏控制：从理论到实操</h3>
+            <p class="desc">把「起手—衔接—收势」拆成可练习的步骤，附带 5 个常见错误与纠正方法。</p>
+            <div class="vid-meta">
+              <span class="author"><span class="mini-av" style="background:linear-gradient(145deg,#38e8ff,#7a5bff)">凛</span>凛川说格斗</span>
+              <span>9.8 万播放</span><span>1.6 万点赞</span>
+            </div>
+            <div class="acts">
+              <button class="act" type="button" data-like>👍 <span>1.6万</span></button>
+              <button class="act" type="button" data-fav>♡ 收藏</button>
+              <button class="act" type="button" data-open="comment">💬 评论</button>
+              <button class="act" type="button" data-copy>🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="list-vid">
+        <div class="lv">
+          <span class="no">01</span>
+          <div>
+            <h4>角色动机解析：塞丽娜为什么必须赢下这一场</h4>
+            <p>从剧本结构出发，聊清人物弧光与对战结果之间的关系 · 塞丽娜映像官方 · 7.2 万播放</p>
+          </div>
+          <span class="k">人物访谈</span>
+        </div>
+        <div class="lv">
+          <span class="no">02</span>
+          <div>
+            <h4>训练场幕后：一天 6 小时的动作排练纪实</h4>
+            <p>记录演员与动作指导从走位到成片的全过程 · 阿武的镜头日记 · 5.9 万播放</p>
+          </div>
+          <span class="k">创作幕后</span>
+        </div>
+        <div class="lv">
+          <span class="no">03</span>
+          <div>
+            <h4>新手三集速览：规则、对局、人物一次看懂</h4>
+            <p>为第一次接触系列的观众准备的入门包 · 塞丽娜映像官方 · 11.3 万播放</p>
+          </div>
+          <span class="k">知识科普</span>
+        </div>
+        <div class="lv">
+          <span class="no">04</span>
+          <div>
+            <h4>球迷视角的城市格斗地图：五座城市的旧拳馆</h4>
+            <p>城市探索与在地文化结合，走访仍在营业的老拳馆 · 城南故事集 · 4.4 万播放</p>
+          </div>
+          <span class="k">城市探索</span>
+        </div>
+        <div class="lv">
+          <span class="no">05</span>
+          <div>
+            <h4>音效设计实验：一记重拳到底由几层声音构成</h4>
+            <p>拆开成片音频轨道，讲清动效与情绪的关系 · 音轨实验室 · 3.7 万播放</p>
+          </div>
+          <span class="k">实用技巧</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 专题企划 ===== -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">专题企划</span>
+          <h2 class="sec-t">围绕<em>《大战塞丽娜2》</em>的三个长期企划</h2>
+          <p class="sec-sub">每个专题都标注更新状态与内容条目，方便你按兴趣追更，也欢迎创作者投稿参与。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="card topic feature">
+          <div class="tfig">
+            <svg viewBox="0 0 480 270" role="img" aria-label="连招实验室专题封面：训练场灯光下的动作分解示意">
+              <rect width="480" height="270" fill="#1a0f22"/>
+              <circle cx="120" cy="70" r="60" fill="#ff3b5c" opacity=".25"/>
+              <circle cx="380" cy="210" r="70" fill="#ffb03b" opacity=".2"/>
+              <g stroke="#ffd7a8" stroke-width="3" fill="none" opacity=".85">
+                <path d="M170 200 q40 -90 80 0 q40 90 80 0"/>
+              </g>
+              <circle cx="250" cy="120" r="18" fill="#fff"/>
+              <text x="26" y="46" fill="#fff" font-size="20" font-weight="800" font-family="PingFang SC,Microsoft YaHei,sans-serif">连招实验室</text>
+              <text x="26" y="74" fill="#ffb6c4" font-size="13" font-family="PingFang SC,Microsoft YaHei,sans-serif">官方重点专题 · 每周更新</text>
+            </svg>
+          </div>
+          <span class="status">● 更新中 · 已上线 12 期</span>
+          <h3>连招实验室：把复杂动作拆成可练的步骤</h3>
+          <p class="td">由官方动作指导与社区创作者共同更新，每一期聚焦一个招式，给出可重复练习的分解流程。</p>
+          <ol>
+            <li>起手位移的三种常见错误与纠正</li>
+            <li>中段衔接的呼吸节奏训练</li>
+            <li>收势与反击的时机判断</li>
+          </ol>
+        </article>
+
+        <article class="card topic">
+          <span class="status">● 更新中 · 已上线 8 期</span>
+          <h3>幕后纪实：一场对局是怎么拍出来的</h3>
+          <p class="td">从勘景、排练到成片调色，完整记录《大战塞丽娜2》摄制团队的日常工作，适合对影像制作感兴趣的观众。</p>
+          <ol>
+            <li>双机位拍摄调度方案公开</li>
+            <li>雨夜场景的灯光与安全预案</li>
+            <li>后期调色流程与色彩记忆点</li>
+          </ol>
+        </article>
+
+        <article class="card topic">
+          <span class="status done">✓ 已完结 · 共 6 期</span>
+          <h3>人物访谈：镜头外的创作者与演员</h3>
+          <p class="td">六位主创的深度对谈，聊训练、聊角色，也聊动作内容在当下语境里的表达可能。</p>
+          <ol>
+            <li>动作指导谈「力量感」从哪来</li>
+            <li>主演聊高难度动作的拍摄安全</li>
+            <li>剪辑师谈节奏与情绪的关系</li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 创作者矩阵 ===== -->
+  <section id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">创作者矩阵</span>
+          <h2 class="sec-t">让<em>专业创作者</em>被看见</h2>
+          <p class="sec-sub">双列简介展示，每位创作者都标注擅长领域、作品数与粉丝数，点击可查看更完整档案。</p>
+        </div>
+      </div>
+      <div class="authors">
+        <article class="card au">
+          <div class="av">
+            <svg viewBox="0 0 64 64" role="img" aria-label="创作者凛川说格斗头像示意">
+              <rect width="64" height="64" fill="#0d2130"/>
+              <circle cx="32" cy="24" r="12" fill="#38e8ff"/>
+              <path d="M14 64 q18 -22 36 0 z" fill="#38e8ff" opacity=".8"/>
+            </svg>
+          </div>
+          <div>
+            <h3>凛川说格斗 <span class="vf">官方认证</span></h3>
+            <p class="role">动作拆解 · 技术流</p>
+            <p class="bio">前职业运动员，转型做动作内容六年，擅长把复杂招式拆成可执行的训练步骤。解说节奏清晰，观点直接，是站内技术向内容的代表创作者，长期参与官方连招实验室企划。</p>
+            <div class="nums"><span><b>142</b>作品</span><span><b>18.6万</b>粉丝</span><span><b>9.2</b>万收藏</span></div>
+            <button class="morelink" type="button" data-author="凛川说格斗|前职业运动员，转型做动作内容六年，擅长把复杂招式拆成可执行的训练步骤。解说节奏清晰，观点直接，是站内技术向内容的代表创作者。|动作拆解 / 技术流">查看创作者档案 →</button>
+          </div>
+        </article>
+
+        <article class="card au">
+          <div class="av">
+            <svg viewBox="0 0 64 64" role="img" aria-label="创作者阿武的镜头日记头像示意">
+              <rect width="64" height="64" fill="#28180c"/>
+              <circle cx="32" cy="24" r="12" fill="#ffb03b"/>
+              <path d="M14 64 q18 -22 36 0 z" fill="#ffb03b" opacity=".8"/>
+            </svg>
+          </div>
+          <div>
+            <h3>阿武的镜头日记 <span class="vf">官方认证</span></h3>
+            <p class="role">创作幕后 · 摄制纪实</p>
+            <p class="bio">自由摄影师与纪录片导演，跟随剧组拍摄超过两年。喜欢把镜头留给现场之外的东西：走位前的沉默、收工后的疲惫，以及一场戏拍成时的笑声。幕后内容温暖真实，社区口碑稳定。</p>
+            <div class="nums"><span><b>96</b>作品</span><span><b>12.4万</b>粉丝</span><span><b>6.8</b>万收藏</span></div>
+            <button class="morelink" type="button" data-author="阿武的镜头日记|自由摄影师与纪录片导演，跟随剧组拍摄超过两年。喜欢把镜头留给现场之外的东西：走位前的沉默、收工后的疲惫。幕后内容温暖真实，社区口碑稳定。|创作幕后 / 摄制纪实">查看创作者档案 →</button>
+          </div>
+        </article>
+
+        <article class="card au">
+          <div class="av">
+            <svg viewBox="0 0 64 64" role="img" aria-label="创作者城南故事集头像示意">
+              <rect width="64" height="64" fill="#132a1c"/>
+              <circle cx="32" cy="24" r="12" fill="#b6ff3b"/>
+              <path d="M14 64 q18 -22 36 0 z" fill="#b6ff3b" opacity=".8"/>
+            </svg>
+          </div>
+          <div>
+            <h3>城南故事集 <span class="vf">社区推荐</span></h3>
+            <p class="role">城市探索 · 在地文化</p>
+            <p class="bio">团队由三位城市影像爱好者组成，专注记录旧拳馆、老剧场与街头训练场。习惯用长镜头和现场声保留烟火气，作品多次被官方推荐到城市探索专题，是内容生态里的多元力量。</p>
+            <div class="nums"><span><b>58</b>作品</span><span><b>7.9万</b>粉丝</span><span><b>4.1</b>万收藏</span></div>
+            <button class="morelink" type="button" data-author="城南故事集|团队由三位城市影像爱好者组成，专注记录旧拳馆、老剧场与街头训练场。习惯用长镜头和现场声保留烟火气，作品多次被官方推荐。|城市探索 / 在地文化">查看创作者档案 →</button>
+          </div>
+        </article>
+
+        <article class="card au">
+          <div class="av">
+            <svg viewBox="0 0 64 64" role="img" aria-label="创作者音轨实验室头像示意">
+              <rect width="64" height="64" fill="#201230"/>
+              <circle cx="32" cy="24" r="12" fill="#b28bff"/>
+              <path d="M14 64 q18 -22 36 0 z" fill="#b28bff" opacity=".8"/>
+            </svg>
+          </div>
+          <div>
+            <h3>音轨实验室 <span class="vf">官方认证</span></h3>
+            <p class="role">声音设计 · 实用技巧</p>
+            <p class="bio">声音设计师出身，痴迷于研究一记重拳由几层声音叠加而成。视频中常把音轨逐层拆开给观众听，用最直观的方式讲清动效与情绪的关系，是许多新创作者的入门参考。</p>
+            <div class="nums"><span><b>74</b>作品</span><span><b>9.6万</b>粉丝</span><span><b>5.5</b>万收藏</span></div>
+            <button class="morelink" type="button" data-author="音轨实验室|声音设计师出身，痴迷于研究一记重拳由几层声音叠加而成。视频中常把音轨逐层拆开给观众听，用最直观的方式讲清动效与情绪的关系。|声音设计 / 实用技巧">查看创作者档案 →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 榜单 + 用户评价 ===== -->
+  <section id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">数据榜单</span>
+          <h2 class="sec-t"><em>热度榜</em>与真实用户评价</h2>
+          <p class="sec-sub">榜单按近 7 天播放、收藏与互动综合计算；评价来自社区真实用户，长度与维度各不相同。</p>
+        </div>
+      </div>
+      <div class="rank-eval">
+        <div class="card rank">
+          <div class="rh"><h3>近 7 天热度榜</h3><span>每日 08:00 更新</span></div>
+          <div class="rrow"><span class="rn top">1</span><div class="rt">雨夜天台的对峙：第 1 集完整拆解<small>塞丽娜映像官方</small></div><span class="rv">12.4w</span></div>
+          <div class="rrow"><span class="rn top">2</span><div class="rt">新手三集速览：规则一次看懂<small>塞丽娜映像官方</small></div><span class="rv">11.3w</span></div>
+          <div class="rrow"><span class="rn">3</span><div class="rt">三段连招的节奏控制<small>凛川说格斗</small></div><span class="rv">9.8w</span></div>
+          <div class="rrow"><span class="rn">4</span><div class="rt">角色动机解析：必须赢下这一场<small>塞丽娜映像官方</small></div><span class="rv">7.2w</span></div>
+          <div class="rrow"><span class="rn">5</span><div class="rt">训练场幕后：一天 6 小时排练<small>阿武的镜头日记</small></div><span class="rv">5.9w</span></div>
+          <div class="rrow"><span class="rn">6</span><div class="rt">城市格斗地图：五座城市旧拳馆<small>城南故事集</small></div><span class="rv">4.4w</span></div>
+        </div>
+        <div class="evals">
+          <article class="card ev">
+            <div class="eh"><span class="mini-av" style="background:#38e8ff">林</span><b>林间有风</b><span>3 天前</span></div>
+            <p class="stars">★★★★★</p>
+            <p>第一次看动作类内容能完整看完，拆解部分讲得特别清楚，跟着练了两周，节奏感确实有提升。</p>
+          </article>
+          <article class="card ev">
+            <div class="eh"><span class="mini-av" style="background:#ffb03b">周</span><b>周末不加班</b><span>5 天前</span></div>
+            <p class="stars">★★★★☆</p>
+            <p>画质是真的高清，雨夜那集的光影很有电影感。唯一希望正片能再多一点，等更新有点久。</p>
+          </article>
+          <article class="card ev">
+            <div class="eh"><span class="mini-av" style="background:#b6ff3b">陈</span><b>陈小满</b><span>1 周前</span></div>
+            <p class="stars">★★★★★</p>
+            <p>幕后纪实看哭了，拍一场戏真的不容易。这种真实的内容比噱头剪辑有力量多了，会一直追。</p>
+          </article>
+          <article class="card ev">
+            <div class="eh"><span class="mini-av" style="background:#b28bff">Y</span><b>Yuki做设计</b><span>1 周前</span></div>
+            <p class="stars">★★★★★</p>
+            <p>作为设计师，非常喜欢这季的色彩方案，冷蓝底加暖色爆点很克制。已经把页面推荐给同事了。</p>
+          </article>
+          <article class="card ev">
+            <div class="eh"><span class="mini-av" style="background:#ff3b5c">老</span><b>老拳馆守夜人</b><span>2 周前</span></div>
+            <p class="stars">★★★★☆</p>
+            <p>从业二十多年，看得出分镜是认真设计的。提个小建议，希望多聊聊防卫意识的日常应用。</p>
+          </article>
+          <article class="card ev">
+            <div class="eh"><span class="mini-av" style="background:#7a5bff">阿</span><b>阿澈想跑步</b><span>2 周前</span></div>
+            <p class="stars">★★★★★</p>
+            <p>投稿过一次幕后素材，第三天就收到回复了，还给了修改建议。这种认真对待用户的态度值得信赖。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 企业动态 + FAQ ===== -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">企业动态</span>
+          <h2 class="sec-t">官方发布与<em>常见问题</em></h2>
+          <p class="sec-sub">品牌资讯、内容更新与帮助说明集中呈现，帮助你更快了解平台规则与参与方式。</p>
+        </div>
+      </div>
+      <div class="dual">
+        <div>
+          <div class="news">
+            <article class="nw">
+              <time>2026-11-28</time>
+              <div><h4>第 3 季高难度连招拆解正式上线</h4><p>四部高清正片同步开放，配套练习清单已发布，欢迎创作者参与二次解读。</p></div>
+            </article>
+            <article class="nw">
+              <time>2026-11-20</time>
+              <div><h4>冬日格斗挑战开放报名</h4><p>面向全社区创作者征集原创视频，设置技术与故事两个赛道，报名入口见页脚。</p></div>
+            </article>
+            <article class="nw">
+              <time>2026-11-12</time>
+              <div><h4>创作者扶持计划第三期启动</h4><p>新增设备支持与流量扶持，重点面向动作、城市探索与幕后纪实方向。</p></div>
+            </article>
+            <article class="nw">
+              <time>2026-10-30</time>
+              <div><h4>正版内容版权说明更新</h4><p>明确转载与二次创作规范，维护原创作者权益，共建健康内容生态。</p></div>
+            </article>
+          </div>
+        </div>
+        <div class="faq" id="faq">
+          <details class="qa" open>
+            <summary>《大战塞丽娜2》在官网可以免费观看吗？</summary>
+            <p>本页推荐的正片与拆解内容均可在线观看，部分高清版本支持收藏与离线下载，具体以条目说明为准。</p>
+          </details>
+          <details class="qa">
+            <summary>如何参与冬日格斗挑战的报名？</summary>
+            <p>点击任一「投稿 / 报名挑战」按钮，填写作品链接与简介即可提交，我们会在 3 个工作日内反馈审核结果。</p>
+          </details>
+          <details class="qa">
+            <summary>投稿对画质和时长有要求吗？</summary>
+            <p>建议 1080P 及以上，时长 3–20 分钟为佳。内容需原创，涉及他人作品请注明授权来源。</p>
+          </details>
+          <details class="qa">
+            <summary>可以转载本站的正片片段吗？</summary>
+            <p>允许在注明来源并保留官方标识的前提下用于评论与解读，商业用途需提前联系官方获得授权。</p>
+          </details>
+          <details class="qa">
+            <summary>怎样关注喜欢的创作者？</summary>
+            <p>在创作者矩阵点击「查看创作者档案」，即可看到其作品列表与关注入口，关注后可接收更新提醒。</p>
+          </details>
+          <details class="qa">
+            <summary>内容更新频率是怎样的？</summary>
+            <p>正片每周五 20:00 更新，拆解与幕后内容不定期发布，专题企划按各自主页标注的节奏推进。</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 合作品牌 ===== -->
+  <section id="partners">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">合作与伙伴</span>
+          <h2 class="sec-t">与<em>值得信赖</em>的伙伴共建内容生态</h2>
+          <p class="sec-sub">从设备支持到联合企划，合作方与品牌一同推动动作内容走向更专业、更多元的表达。</p>
+        </div>
+        <button class="btn btn-g" type="button" data-open="submit">成为合作方</button>
+      </div>
+      <div class="partners">
+        <div class="pt"><span class="pm" style="background:#38e8ff">光</span><div><b>光弧影像</b><span>设备支持</span></div></div>
+        <div class="pt"><span class="pm" style="background:#ffb03b">动</span><div><b>动线工作室</b><span>联合企划</span></div></div>
+        <div class="pt"><span class="pm" style="background:#b6ff3b">城</span><div><b>城市运动周</b><span>活动合作</span></div></div>
+        <div class="pt"><span class="pm" style="background:#b28bff">声</span><div><b>声场实验室</b><span>声音支持</span></div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-grid">
+      <div class="ft-brand ft">
+        <a class="brand" href="#top" aria-label="返回塞丽娜映像首页">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M14 50 L32 10 L50 50 L32 40 Z" fill="#fff"/></svg>
+          </span>
+          <span class="bt">塞丽娜映像<span class="bs">SERENA VISION</span></span>
+        </a>
+        <p>塞丽娜映像官方网站｜专注动作格斗题材的原创高清视频品牌，深耕垂直领域，以专业影像与持续运营陪伴创作者成长。</p>
+      </div>
+      <div class="ft">
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#videos">精品视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#rank">数据榜单</a></li>
+        </ul>
+      </div>
+      <div class="ft">
+        <h4>品牌</h4>
+        <ul>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#partners">合作品牌</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+      <div class="ft">
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#faq">投稿须知</a></li>
+          <li><a href="#faq">版权说明</a></li>
+          <li><button class="morelink" type="button" data-open="submit" style="font-size:12.8px;color:var(--sub)">报名挑战</button></li>
+          <li><button class="morelink" type="button" data-open="share" style="font-size:12.8px;color:var(--sub)">分享官网</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© 2026 塞丽娜映像 版权所有 · 官方网站 · 持续运营中</span>
+      <span>备案号：京ICP备2026×××××号 · 网络文化经营许可 · 内容均为原创正版</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<!-- 弹窗 -->
+<div class="mask" id="mask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" id="modalBox">
+    <button class="close" type="button" id="modalClose" aria-label="关闭弹窗">×</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ===== 移动端导航 ===== */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ===== Toast ===== */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 2200);
+  }
+
+  /* ===== 搜索反馈 ===== */
+  var sInput = document.getElementById('searchInput');
+  var sFeed = document.getElementById('searchFeed');
+  var sBtn = document.getElementById('searchBtn');
+  var pool = ['连招拆解','雨夜天台对峙','幕后纪实','角色动机','城市格斗地图','音效设计','新手三集速览','创作者访谈'];
+  function doSearch(){
+    var q = sInput.value.trim();
+    if(!q){
+      sFeed.textContent = '试试搜索：连招拆解 / 幕后纪实 / 新手三集速览';
+      sFeed.classList.add('on');
+      return;
+    }
+    var hit = pool.filter(function(p){ return p.indexOf(q) > -1 || q.indexOf(p) > -1; });
+    if(hit.length){
+      sFeed.textContent = '为你找到 ' + hit.length + ' 个相关结果：' + hit.join('、') + '（点击视频区查看）';
+    }else{
+      sFeed.textContent = '暂未找到「' + q + '」的直接匹配，已为你推荐：新手三集速览、连招拆解';
+    }
+    sFeed.classList.add('on');
+    toast('搜索完成');
+  }
+  sBtn.addEventListener('click', doSearch);
+  sInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+  sInput.addEventListener('input', function(){ if(!sInput.value.trim()){ sFeed.classList.remove('on'); } });
+
+  /* ===== 点赞 / 收藏 ===== */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var on = likeBtn.classList.toggle('liked');
+      if(span){
+        var raw = span.textContent.replace(/[^\d.]/g,'');
+        var num = parseFloat(raw) || 0;
+        var unit = /万/.test(span.textContent) ? '万' : '';
+        num = on ? num + 0.1 : Math.max(0, num - 0.1);
+        span.textContent = num.toFixed(1) + unit;
+      }
+      toast(on ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var f = favBtn.classList.toggle('liked');
+      favBtn.textContent = f ? '♥ 已收藏' : '♡ 收藏';
+      toast(f ? '已收藏该内容' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('[data-copy]');
+    if(copyBtn){
+      var link = window.location.href.split('#')[0] + '#videos';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ toast('链接已复制，可分享给朋友'); })
+        .catch(function(){ toast('复制失败，请手动复制地址'); });
+      }else{
+        toast('链接已生成：' + link);
+      }
+      return;
+    }
+    var openBtn = e.target.closest('[data-open]');
+    if(openBtn){
+      openModal(openBtn.getAttribute('data-open'), openBtn);
+      return;
+    }
+    var auBtn = e.target.closest('[data-author]');
+    if(auBtn){
+      var parts = auBtn.getAttribute('data-author').split('|');
+      openAuthor(parts[0], parts[1], parts[2]);
+      return;
+    }
+  });
+
+  /* ===== 弹窗系统 ===== */
+  var mask = document.getElementById('mask');
+  var mBox = document.getElementById('modalBox');
+  var mContent = document.getElementById('modalContent');
+  var lastFocus = null;
+
+  function openModal(kind, trigger){
+    lastFocus = trigger || document.activeElement;
+    if(kind === 'comment'){
+      mContent.innerHTML = '<h3 id="modalTitle">发表评论</h3><p class="mh">友善交流，理性讨论，共同维护社区氛围。</p>'
+        + '<textarea id="cmtArea" placeholder="说说你对这期内容的看法…"></textarea>'
+        + '<button class="btn btn-p" type="button" id="cmtSend" style="width:100%">发布评论</button>';
+    }else if(kind === 'submit'){
+      mContent.innerHTML = '<h3 id="modalTitle">投稿 / 报名挑战</h3><p class="mh">填写作品信息，我们会在 3 个工作日内反馈。</p>'
+        + '<input id="sbTitle" type="text" placeholder="作品标题">'
+        + '<input id="sbLink" type="text" placeholder="作品链接（选填）">'
+        + '<textarea id="sbDesc" placeholder="简单介绍你的作品方向与亮点…"></textarea>'
+        + '<button class="btn btn-p" type="button" id="sbSend" style="width:100%">提交</button>';
+    }else if(kind === 'share'){
+      mContent.innerHTML = '<h3 id="modalTitle">分享官方网站</h3><p class="mh">把《大战塞丽娜2》官方频道分享给朋友。</p>'
+        + '<div class="share-row"><button type="button" data-share="微信">微信</button>'
+        + '<button type="button" data-share="微博">微博</button>'
+        + '<button type="button" data-share="QQ">QQ</button></div>'
+        + '<button class="btn btn-g" type="button" data-copy style="width:100%;margin-top:6px">复制官网链接</button>';
+    }
+    mask.classList.add('on');
+    document.body.style.overflow = 'hidden';
+    setTimeout(function(){
+      var first = mBox.querySelector('textarea, input, button:not(.close)');
+      if(first) first.focus();
+    }, 60);
+  }
+
+  function closeModal(){
+    mask.classList.remove('on');
+    document.body.style.overflow = '';
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('on')) closeModal();
+  });
+
+  mask.addEventListener('click', function(e){
+    var send = e.target.closest('#cmtSend');
+    if(send){
+      var area = document.getElementById('cmtArea');
+      if(!area.value.trim()){ toast('请先写点内容再发布'); return; }
+      toast('评论已提交，审核后展示');
+      closeModal();
+      return;
+    }
+    var sbSend = e.target.closest('#sbSend');
+    if(sbSend){
+      var t = document.getElementById('sbTitle');
+      if(!t.value.trim()){ toast('请填写作品标题'); t.focus(); return; }
+      toast('投稿已收到，3 个工作日内反馈');
+      closeModal();
+      return;
+    }
+    var sh = e.target.closest('[data-share]');
+    if(sh){
+      var ch = sh.getAttribute('data-share');
+      toast('已唤起' + ch + '分享面板');
+      closeModal();
+    }
+  });
+
+  function openAuthor(name, bio, field){
+    lastFocus = document.activeElement;
+    mContent.innerHTML = '<h3 id="modalTitle">' + name + '</h3>'
+      + '<p class="mh">' + field + ' · 官方认证创作者</p>'
+      + '<p style="font-size:13.5px;color:#c3cee2;line-height:1.8">' + bio + '</p>'
+      + '<div style="display:flex;gap:10px;margin-top:18px">'
+      + '<button class="btn btn-p" type="button" id="followBtn" style="flex:1">+ 关注</button>'
+      + '<button class="btn btn-g" type="button" data-open="share" style="flex:1">分享</button>'
+      + '</div>';
+    mask.classList.add('on');
+    document.body.style.overflow = 'hidden';
+    setTimeout(function(){
+      var fb = document.getElementById('followBtn');
+      if(fb){
+        fb.addEventListener('click', function(){
+          var on = fb.textContent.indexOf('已') === 0;
+          fb.textContent = on ? '+ 关注' : '✓ 已关注';
+          toast(on ? '已取消关注' : '关注成功，将接收更新提醒');
+        });
+        fb.focus();
+      }
+    }, 60);
+  }
+
+  /* ===== 回到顶部 ===== */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('on', window.scrollY > 600);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ===== 数字滚动 ===== */
+  var counters = document.querySelectorAll('[data-count]');
+  var done = false;
+  function runCounters(){
+    if(done) return;
+    var trigger = document.getElementById('brand');
+    if(!trigger) return;
+    if(trigger.getBoundingClientRect().top < window.innerHeight - 80){
+      done = true;
+      counters.forEach(function(el){
+        var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+        var cur = 0;
+        var step = Math.max(1, Math.round(target / 48));
+        var timer = setInterval(function(){
+          cur += step;
+          if(cur >= target){ cur = target; clearInterval(timer); }
+          el.textContent = cur;
+        }, 20);
+      });
+    }
+  }
+  window.addEventListener('scroll', runCounters, {passive:true});
+  window.addEventListener('load', runCounters);
+})();
+</script>
+</body>
+            </html>
